@@ -43,8 +43,9 @@ python app.py
 - Edit：仅编辑
 - Split：左右分屏（支持滚动同步）
 
-### 5. AI 分类（SiliconFlow）
-在左侧 `AI Classify` 填写：
+### 5. AI 分类（api）
+在左侧 `AI Classify` 填写 (我用的siliconflow deepseek-v3)：
+
 - **Base URL**: `https://api.siliconflow.cn/v1`
 - **Model**: `deepseek-ai/DeepSeek-V3`
 - **API Key**: 你的 SiliconFlow Key
