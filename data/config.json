@@ -1,0 +1,24 @@
+{
+  "root_paths": [
+    "/Users/lqh/Library/CloudStorage/OneDrive-\u4e2a\u4eba/local_project"
+  ],
+  "scan_interval_sec": 300,
+  "auto_tag": {
+    "enabled": true,
+    "include_path": true,
+    "include_keywords": true,
+    "max_keywords": 5,
+    "max_total": 8
+  },
+  "ai": {
+    "enabled": true,
+    "api_key": "sk-vulqrfcisnzrutbiwrcfdsgzevkdedyugbpualscggksnvom",
+    "base_url": "https://api.siliconflow.cn",
+    "model": "deepseek-ai/DeepSeek-V3",
+    "auto_on_scan": true,
+    "max_chars": 12000,
+    "tags_max": 8,
+    "timeout_sec": 45
+  },
+  "root_path": "/Users/lqh/Library/CloudStorage/OneDrive-\u4e2a\u4eba/local_project"
+}

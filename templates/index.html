@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Markdown Vault</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo">MV</div>
+          <div>
+            <div class="title">Markdown Vault</div>
+            <div class="subtitle">Local tag + search</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Theme</div>
+          <select id="themeSelect">
+            <option value="dark">Deep Space (Dark)</option>
+            <option value="light">Quartz (Light)</option>
+            <option value="sepia">Library (Sepia)</option>
+          </select>
+        </div>
+
+        <div class="section" data-section="library">
+          <div class="section-title-row">
+            <div class="section-title">Library Paths</div>
+            <button class="section-toggle" data-toggle="library">Hide</button>
+          </div>
+          <div class="section-body">
+            <textarea id="pathInput" rows="4" placeholder="/Users/you/notes\n/Users/you/projects/docs"></textarea>
+            <div class="row">
+              <button id="savePath" class="primary">Set Paths</button>
+              <button id="rescan" class="ghost">Rescan</button>
+            </div>
+            <label class="toggle">
+              <input id="autoTagToggle" type="checkbox" />
+              <span>Auto-tag (folders + keywords)</span>
+            </label>
+            <div id="status" class="status"></div>
+          </div>
+        </div>
+
+        <div class="section" data-section="ai">
+          <div class="section-title-row">
+            <div class="section-title">AI Classify</div>
+            <button class="section-toggle" data-toggle="ai">Hide</button>
+          </div>
+          <div class="section-body">
+            <input id="aiKey" type="password" placeholder="SiliconFlow API key" />
+            <input id="aiModel" type="text" placeholder="Model (e.g. deepseek-ai/DeepSeek-V3)" />
+            <input id="aiBaseUrl" type="text" placeholder="Base URL (default: https://api.siliconflow.cn/v1)" />
+            <label class="toggle">
+              <input id="aiEnable" type="checkbox" />
+              <span>Enable AI tagging</span>
+            </label>
+            <label class="toggle">
+              <input id="aiAuto" type="checkbox" />
+              <span>Auto-classify on scan</span>
+            </label>
+            <label class="toggle">
+              <input id="aiOnlyUnclassified" type="checkbox" checked />
+              <span>Only unclassified</span>
+            </label>
+            <div class="row">
+              <button id="saveAi" class="ghost">Save AI</button>
+              <button id="aiClassifyAll" class="ghost">Classify All</button>
+            </div>
+            <div class="progress">
+              <div id="aiProgressBar" class="progress-bar"></div>
+            </div>
+            <div id="aiProgressText" class="status"></div>
+            <div class="status">Keys are stored locally.</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Tags</div>
+          <div id="tagList" class="tag-list"></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="header">
+          <input id="searchInput" type="text" placeholder="Search title, content, category, tag" />
+        </header>
+
+        <div class="content">
+          <div class="list" id="docList"></div>
+          <div class="preview" id="preview">
+            <div class="preview-empty">
+              <div class="preview-title">Select a document</div>
+              <div class="preview-subtitle">Preview and tag management will appear here.</div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
