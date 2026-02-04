@@ -18,7 +18,7 @@
 
 ## 安装与运行
 ```bash
-cd /Users/lqh/Downloads/code_revise/md_manager
+cd md_manager
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
